@@ -92,9 +92,9 @@ Ouvrez une Pull Request
 ## 📄 Licence
 Distribué sous licence MIT. Voir LICENSE pour plus d'informations.
 
-## 👤 Auteur
+## 👤 Auteurs
 
-GitHub: @votre-username
+GitHub: @patrick-thadeus01 , @debutanteCarelle , @sorel-stack , @manuelladjuikom-create 
 
 ⭐ N'oubliez pas de mettre une étoile si vous aimez ce projet !
 
