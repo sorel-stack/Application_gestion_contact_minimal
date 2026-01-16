@@ -23,3 +23,78 @@ Une application Android de gestion de contacts développée avec **Jetpack Compo
 1. **Clonez le projet** :
 ```bash
 git clone https://github.com/sorel-stack/Application_gestion_contact_minimal.git
+```
+2. **Ouvrez dans Android Studio**
+
+3. **Configurez l'émulateur ou un appareil physique**
+
+Compilez et exécutez
+
+## Structures du projet
+```
+app/src/main/java/com/example/minicarnettelephonique/
+├── MainActivity.kt
+├── screens/                 # Écrans de l'application
+│   ├── ContactListScreen.kt
+│   └── AddEditContactScreen.kt
+├── navigation/              # Gestion de la navigation
+│   └── NavGraph.kt
+├── viewmodel/               # Logique métier
+│   └── ContactViewModel.kt
+├── data/                    # Accès aux données
+│   └── ContactsRepository.kt
+├── model/                   # Modèles de données
+│   └── Contact.kt
+└── components/              # Composants réutilisables
+    └── DeleteConfirmationDialog.kt
+```
+
+## 🏗️ Architecture
+
+L'application utilise l'architecture MVVM (Model-View-ViewModel) :
+
+**Model :** Données et accès (Repository + DataStore)
+
+**View :** Interface utilisateur (Jetpack Compose)
+
+**ViewModel :** Logique métier et gestion d'état
+
+## 💻 Technologies utilisées
+
+**Kotlin** - Langage principal
+
+**Jetpack Compose** - Interface utilisateur
+
+**Navigation Compose**- Navigation entre écrans
+
+**ViewModel** - Gestion du cycle de vie
+
+**DataStore** - Persistance des données
+
+**Coroutines** - Programmation asynchrone
+
+**Material Design 3** - Design système
+
+## 🤝 Contribution
+
+Toutes contributions sont les bienvenues !
+
+Fork le projet
+
+Créez une branche (git checkout -b feature/AmazingFeature)
+
+Commitez vos changements (git commit -m 'Add AmazingFeature')
+
+Poussez la branche (git push origin feature/AmazingFeature)
+
+Ouvrez une Pull Request
+
+## 📄 Licence
+Distribué sous licence MIT. Voir LICENSE pour plus d'informations.
+
+## 👤 Auteur
+
+GitHub: @votre-username
+
+⭐ N'oubliez pas de mettre une étoile si vous aimez ce projet !
+
